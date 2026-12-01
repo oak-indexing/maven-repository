@@ -3,21 +3,21 @@
   <groupId>com.adobe.aem.indexing</groupId>
   <artifactId>expanded-page-index</artifactId>
   <versioning>
-    <lastUpdated>20261120105952</lastUpdated>
+    <lastUpdated>20261201075046</lastUpdated>
     <snapshot>
-      <timestamp>20261120.105952</timestamp>
-      <buildNumber>18</buildNumber>
+      <timestamp>20261201.075046</timestamp>
+      <buildNumber>19</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>0.0.0-20261120.105952-18</value>
-        <updated>20261120105952</updated>
+        <value>0.0.0-20261201.075046-19</value>
+        <updated>20261201075046</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>jar</extension>
-        <value>0.0.0-20261120.105952-18</value>
-        <updated>20261120105952</updated>
+        <value>0.0.0-20261201.075046-19</value>
+        <updated>20261201075046</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
